@@ -35,10 +35,10 @@ const barlowCondensed = localFont({
 });
 
 export const metadata: Metadata = {
-  title: "Auto Detailing Pro - Professional Car Detailing Services",
-  description: "Premium car detailing services including ceramic coating, paint protection, interior cleaning, and full-service auto detailing. Professional results guaranteed.",
-  keywords: "car detailing, auto detailing, ceramic coating, paint protection, interior cleaning, car wash, professional detailing",
-  authors: [{ name: "Auto Detailing Pro" }],
+  title: "Twin Turbo Details - Luxury Mobile Auto Detailing | GTA, Canada",
+  description: "Twin Turbo Details - Premium mobile auto detailing service in the Greater Toronto Area, Canada. Luxury interior & exterior services brought to your location.",
+  keywords: "mobile auto detailing, luxury car detailing, GTA detailing, Toronto car care, premium detailing, Twin Turbo Details, mobile car wash",
+  authors: [{ name: "Twin Turbo Details" }],
   viewport: "width=device-width, initial-scale=1",
 };
 
